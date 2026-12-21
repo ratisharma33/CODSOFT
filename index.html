@@ -225,5 +225,39 @@
 </footer>
 
 <script src="script.js"></script>
+  <div class="chatbot">
+  <button id="chatToggle" class="chat-toggle" aria-label="Open AI assistant">
+    ✦
+  </button>
+
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div>
+        <h3>Rati's AI Assistant</h3>
+        <span>● Online | Portfolio Guide</span>
+      </div>
+      <button id="chatClose" aria-label="Close chat">×</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="bot-message">
+        Hi! 👋 I'm Rati's AI assistant. Ask me about her skills,
+        projects, education, internships or experience!
+      </div>
+    </div>
+
+    <div class="quick-questions">
+      <button data-question="Tell me about Rati.">About Rati</button>
+      <button data-question="What projects has Rati built?">Projects</button>
+      <button data-question="What are Rati's technical skills?">Skills</button>
+    </div>
+
+    <form id="chatForm" class="chat-input-area">
+      <input id="chatInput" type="text"
+        placeholder="Ask me anything..." autocomplete="off" required>
+      <button type="submit" aria-label="Send message">➤</button>
+    </form>
+  </div>
+</div>
 </body>
 </html>
