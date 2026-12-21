@@ -1123,4 +1123,18 @@ footer > a:last-child {
   height: 28px;
   display: block;
 }
+#chatToggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 0 !important;
+}
+
+#chatToggle svg {
+  display: block !important;
+  width: 30px !important;
+  height: 30px !important;
+  color: #00e5ff !important;
+  flex-shrink: 0;
+}
 
