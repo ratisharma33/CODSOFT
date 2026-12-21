@@ -1,148 +1,229 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rati Sharma | Portfolio</title>
-
-   
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-
-
-    <link rel="stylesheet" href="astyle.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <title>Rati Sharma | Developer Portfolio</title>
+  <meta name="description" content="Rati Sharma - BCA student, developer and AI enthusiast. Explore projects, skills and experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-   
-    <nav>
-        <strong>Rati Sharma</strong>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="toggle">
-            <i class="fas fa-bars"></i>
-        </div>
-    </nav>
+<div class="cursor-glow"></div>
 
-    <header id="home">
-        <h1>Rati Sharma</h1>
-        <p>BCA Student at Chandigarh University</p>
-        <div style="margin-top:15px;">
-            <a href="https://www.linkedin.com/in/rati-sharma-b6730932a" target="_blank">
-                <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="https://github.com/ratisharma33" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-        </div>
-    </header>
+<header class="navbar">
+  <a href="#home" class="logo">R<span>.</span>SHARMA</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#agents">AI Agents</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+  </nav>
+</header>
 
-    
-    <section id="about">
-        <h2>About Me</h2>
-        <div class="about">
-            <img src="https://i.pinimg.com/1200x/66/2e/fa/662efade7487e6c399b1667a60c9cae6.jpg" alt="Your Image">
-            <div class="card">
-                I am a 2nd year 4th sem BCA student at Chandigarh University, passionate about programming,
-                web development, app development, and database systems. I enjoy building
-                simple, responsive websites using HTML, CSS, and JavaScript.
-            </div>
-        </div>
-    </section>
+<main>
+<section class="hero section" id="home">
+  <div class="hero-content">
+    <div class="status"><span></span> AVAILABLE FOR OPPORTUNITIES</div>
+    <p class="eyebrow">HELLO, I'M RATI SHARMA</p>
+    <h1>Building the <span>Future</span><br>with Technology.</h1>
+    <p class="hero-description">
+      BCA Student | Developer | Data & AI Enthusiast.
+      I turn ideas into digital experiences through code,
+      creativity and intelligent technology.
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary">Explore My Work ↗</a>
+      <a href="#contact" class="btn secondary">Get In Touch</a>
+    </div>
+    <div class="social-links">
+      <a href="https://github.com/ratisharma33" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/rati-sharma-b6730932a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
 
-    
-    <section id="skills" class="skills">
-        <h2>Skills & Expertise</h2>
-        <ul>
-            <li>HTML & CSS</li>
-            <li>JavaScript (Basics)</li>
-            <li>Responsive Web Design</li>
-            <li>Git & GitHub</li>
-            <li>Basic Backend Concepts</li>
-            <li>Problem Solving</li>
-            <li>C, C++</li>
-            <li> dbms,sql</li>
-            <li> computer networking</li>
-            <li> object orinted programming </li>
-            <li>data structure algorithum</li>
-        </ul>
-    </section>
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="profile-card">
+      <div class="profile-top"><span>CREATIVE MINDSET</span><span>01 / 04</span></div>
+      <div class="profile-symbol">RS<span>.</span></div>
+      <h2>Think. Build. Innovate.</h2>
+      <p>Exploring technology, one project at a time.</p>
+      <div class="profile-bottom"><span>INDIA</span><span>✦ 2026</span></div>
+    </div>
+  </div>
+  <div class="scroll-indicator">SCROLL TO EXPLORE ↓</div>
+</section>
 
-    
-    <section id="projects" class="projects">
-        <h2>Projects</h2>
+<section class="section about" id="about">
+  <div class="section-heading">
+    <p class="eyebrow">01 / ABOUT ME</p>
+    <h2>More Than Just <span>Code.</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text">
+      <h3>Curious mind. Creative thinker. Technology enthusiast.</h3>
+      <p>
+        I'm Rati Sharma, a Bachelor of Computer Applications student
+        at Chandigarh University, currently in my final year.
+        I'm passionate about software development, data science,
+        artificial intelligence and building meaningful digital solutions.
+      </p>
+      <p>
+        From developing web applications to experimenting with
+        computer vision and machine learning, I enjoy learning
+        new technologies and turning concepts into practical projects.
+      </p>
+      <a href="https://github.com/ratisharma33" class="text-link" target="_blank" rel="noopener">Explore my GitHub ↗</a>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card"><h3>05<span>+</span></h3><p>Internship experiences</p></div>
+      <div class="stat-card"><h3>04<span>+</span></h3><p>Featured projects</p></div>
+      <div class="stat-card"><h3>05<span>th</span></h3><p>BCA semester</p></div>
+      <div class="stat-card"><h3>∞</h3><p>Curiosity to learn</p></div>
+    </div>
+  </div>
+</section>
 
-        <div class="card">
-            <h3>Portfolio Website</h3>
-            <p>
-                A personal portfolio website created using HTML and CSS to
-                showcase my skills, projects, and contact details.  
-            </p>
-        </div>
+<section class="section skills" id="skills">
+  <div class="section-heading">
+    <p class="eyebrow">02 / EXPERTISE</p>
+    <h2>My Technical <span>Arsenal.</span></h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card"><span>01</span><h3>Programming</h3><p>C · C++ · Python · SQL · JavaScript</p></div>
+    <div class="skill-card"><span>02</span><h3>Web Development</h3><p>HTML · CSS · React · Node.js · Express</p></div>
+    <div class="skill-card"><span>03</span><h3>Data & Analytics</h3><p>Excel · Tableau · Power BI · Data Analysis</p></div>
+    <div class="skill-card"><span>04</span><h3>AI & Machine Learning</h3><p>PyTorch · Computer Vision · MediaPipe · ML Concepts</p></div>
+    <div class="skill-card"><span>05</span><h3>Databases</h3><p>MongoDB · MySQL · Database Management</p></div>
+    <div class="skill-card"><span>06</span><h3>Tools & Platforms</h3><p>GitHub · VS Code · Figma · Jupyter Notebook</p></div>
+  </div>
+</section>
 
-        <div class="card">
-            <h3>Sudoku Solver Project</h3>
-            <p>
-                A web application that solves 9x9 Sudoku grids using backtracking algorithms,
-                teaches users, and provides hints to learn problem-solving logic.
-            </p>
-        </div>
+<section class="section projects" id="projects">
+  <div class="section-heading">
+    <p class="eyebrow">03 / SELECTED WORK</p>
+    <h2>Things I've <span>Built.</span></h2>
+    <p class="section-subtitle">A selection of projects showcasing my technical journey.</p>
+  </div>
+  <div class="projects-grid">
 
-        <div class="card">
-            <h3>Hospital Management System</h3>
-            <p>
-                SQL and DBMS-based system to manage hospital operations such as patient registration,
-                doctor management, appointments, billing, medications, and room allocation.
-            </p>
-        </div>
+    <article class="project-card">
+      <div class="project-number">PROJECT 01</div>
+      <div class="project-icon">◈</div>
+      <h3>Satellite Data Fusion</h3>
+      <p>Deep generative SAR-to-Optical translation using PyTorch to transform single-channel SAR imagery into synthetic RGB optical imagery.</p>
+      <div class="tags"><span>Python</span><span>PyTorch</span><span>Deep Learning</span></div>
+      <a href="https://github.com/ratisharma33/satellite-sensor-fusion" target="_blank" rel="noopener">View Project ↗</a>
+    </article>
 
-        <div class="card">
-            <h3>Shortest Path Program</h3>
-            <p>
-                 Created A program to settle debts among multiple people by calculating who owes whom and how much.
-            </p>
-        </div>
-    </section>
+    <article class="project-card">
+      <div class="project-number">PROJECT 02</div>
+      <div class="project-icon">⌘</div>
+      <h3>GestureOS</h3>
+      <p>An AI-powered air-writing and hand gesture recognition system exploring touchless computer interaction.</p>
+      <div class="tags"><span>Python</span><span>MediaPipe</span><span>Computer Vision</span></div>
+      <a href="https://github.com/ratisharma33/-GestureOS-AI-Powered-Air-Writing-Hand-Gesture-Control" target="_blank" rel="noopener">View Project ↗</a>
+    </article>
 
-    
-    <section class="resume">
-        <h2>Resume</h2>
-        <a href="file:///C:/Users/hp/myresume.html" download="rati_sharma_resume">Download Resume</a>
-    </section>
+    <article class="project-card">
+      <div class="project-number">PROJECT 03</div>
+      <div class="project-icon">◎</div>
+      <h3>EduVoice</h3>
+      <p>A voice-enabled personal assistant concept for academic activities, designed to simplify access to student information.</p>
+      <div class="tags"><span>React</span><span>Node.js</span><span>Express</span></div>
+      <a href="https://github.com/ratisharma33" target="_blank" rel="noopener">GitHub Profile ↗</a>
+    </article>
 
-   
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <form>
-            <input type="text" placeholder="Your name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea rows="10" placeholder="Your Message"></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+    <article class="project-card">
+      <div class="project-number">PROJECT 04</div>
+      <div class="project-icon">⌘</div>
+      <h3>Web Development Projects</h3>
+      <p>Responsive portfolio, landing page and interactive calculator developed during web development practice and internship.</p>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <a href="https://github.com/ratisharma33" target="_blank" rel="noopener">Explore GitHub ↗</a>
+    </article>
 
-   
-    <footer>
-        <p>© 2025 Rati Sharma. All Rights Reserved.</p>
-        <a href="https://www.linkedin.com/in/rati-sharma-b6730932a">LinkedIn</a>
-        <a href="https://github.com/ratisharma33">GitHub</a>
-    </footer>
+  </div>
+</section>
 
-  
-    <script>
-        const toggle = document.querySelector('.toggle');
-        const navLinks = document.querySelector('.nav-links');
+<section class="section agents" id="agents">
+  <div class="section-heading">
+    <p class="eyebrow">04 / NEXT GENERATION TECHNOLOGY</p>
+    <h2>Exploring <span>AI Agents.</span></h2>
+    <p class="section-subtitle">Moving beyond traditional automation towards intelligent systems.</p>
+  </div>
+  <div class="agent-banner">
+    <div>
+      <div class="agent-label"><span class="pulse"></span> EXPLORING AGENTIC AI</div>
+      <h3>From intelligent tools<br>to autonomous workflows.</h3>
+      <p>Learning how AI agents can reason, use tools, process information and automate multi-step tasks.</p>
+    </div>
+    <div class="agent-graphic">
+      <div class="agent-core">AI</div>
+      <div class="agent-node node-one">THINK</div>
+      <div class="agent-node node-two">ACT</div>
+      <div class="agent-node node-three">LEARN</div>
+    </div>
+  </div>
+  <div class="agent-grid">
+    <div class="agent-card"><span>01</span><h3>Research Agents</h3><p>Exploring AI-assisted information gathering, summarization and research workflows.</p><small>LEARNING / EXPLORING</small></div>
+    <div class="agent-card"><span>02</span><h3>Automation Agents</h3><p>Understanding multi-step task automation and tool-based AI workflows.</p><small>LEARNING / EXPLORING</small></div>
+    <div class="agent-card"><span>03</span><h3>AI Assistants</h3><p>Exploring conversational assistants that can interpret user requests and support tasks.</p><small>LEARNING / EXPLORING</small></div>
+  </div>
+</section>
 
-        toggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            toggle.querySelector('i').classList.toggle('fa-bars');
-            toggle.querySelector('i').classList.toggle('fa-times');
-        });
-    </script>
+<section class="section experience" id="experience">
+  <div class="section-heading">
+    <p class="eyebrow">05 / EXPERIENCE</p>
+    <h2>My Professional <span>Journey.</span></h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item"><div class="timeline-dot"></div><div><span>DEC 2025 – JAN 2026</span><h3>CodSoft</h3><h4>Web Development Intern</h4><p>Developed portfolio, landing page and calculator projects using HTML, CSS and JavaScript.</p></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div><span>2025</span><h3>Deloitte Virtual Experience</h3><h4>Data Analyst Simulation</h4><p>Worked on data analysis activities involving Excel and Tableau through a virtual job simulation.</p></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div><span>2025</span><h3>Horizon TechX</h3><h4>AI & Data Science Intern</h4><p>Gained exposure to artificial intelligence and data science concepts.</p></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div><span>2025</span><h3>Satyukt Analytics</h3><h4>Remote Sensing Intern</h4><p>Explored remote sensing concepts and satellite data applications.</p></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div><span>JUN – JUL 2025</span><h3>Pahal NGO</h3><h4>Social Internship</h4><p>Participated in a four-week social internship program.</p></div></div>
+  </div>
+</section>
 
+<section class="section education" id="education">
+  <div class="section-heading">
+    <p class="eyebrow">06 / EDUCATION</p>
+    <h2>Academic <span>Background.</span></h2>
+  </div>
+  <div class="education-card">
+    <div class="education-icon">✦</div>
+    <div><span>2024 – PRESENT</span><h3>Chandigarh University</h3><p>Bachelor of Computer Applications (BCA)</p><small>Currently pursuing · 5th Semester</small></div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <p class="eyebrow">07 / LET'S CONNECT</p>
+  <h2>Have an idea?<br>Let's make it <span>happen.</span></h2>
+  <p>Open to internships, collaborations and exciting opportunities.</p>
+  <div class="contact-buttons">
+    <a class="btn primary" href="mailto:YOUR_EMAIL@gmail.com">Email Me ↗</a>
+    <a class="btn secondary" href="https://www.linkedin.com/in/rati-sharma-b6730932a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="#home" class="logo">R<span>.</span>SHARMA</a>
+  <p>Designed & Built with curiosity. © <span id="year"></span> Rati Sharma.</p>
+  <a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
