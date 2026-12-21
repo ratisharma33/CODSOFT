@@ -1,44 +1,90 @@
+const chatToggle = document.getElementById("chatToggle");
+const chatClose = document.getElementById("chatClose");
+const chatWindow = document.getElementById("chatWindow");
+const chatForm = document.getElementById("chatForm");
+const chatInput = document.getElementById("chatInput");
+const chatMessages = document.getElementById("chatMessages");
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+const conversation = [];
 
-menuToggle.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
+chatToggle.addEventListener("click", () => {
+  chatWindow.classList.toggle("open");
 });
 
-document.querySelectorAll("#navLinks a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("active");
+chatClose.addEventListener("click", () => {
+  chatWindow.classList.remove("open");
+});
+
+function addMessage(message, type) {
+  const div = document.createElement("div");
+  div.className = type === "user" ? "user-message" : "bot-message";
+  div.textContent = message;
+  chatMessages.appendChild(div);
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+  return div;
+}
+
+async function sendMessage(message) {
+  addMessage(message, "user");
+  conversation.push({ role: "user", parts: [{ text: message }] });
+
+  const loading = addMessage("Thinking...", "bot");
+
+  try {
+    const response = await fetch("YOUR_BACKEND_URL/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: conversation })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error || "The assistant is temporarily unavailable.");
+    }
+
+    const answer = data.reply || "Sorry, I couldn't generate a response.";
+    loading.textContent = answer;
+
+    conversation.push({
+      role: "model",
+      parts: [{ text: answer }]
+    });
+
+    if (conversation.length > 12) {
+      conversation.splice(0, 2);
+    }
+  } catch (error) {
+    loading.textContent = error.message;
+  }
+}
+
+chatForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const message = chatInput.value.trim();
+  if (!message) return;
+
+  chatInput.value = "";
+  await sendMessage(message);
+});
+
+document.querySelectorAll(".quick-questions button").forEach(button => {
+  button.addEventListener("click", () => {
+    sendMessage(button.dataset.question);
   });
 });
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-// Reveal elements while scrolling
-const revealElements = document.querySelectorAll(
-  ".section-heading, .about-grid, .skill-card, .project-card, .agent-banner, .agent-card, .timeline-item, .education-card"
-);
-
-revealElements.forEach(element => element.classList.add("reveal"));
+// Keep existing portfolio features
+document.getElementById("year").textContent = new Date().getFullYear();
 
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.12 });
 
-revealElements.forEach(element => observer.observe(element));
-
-// Subtle mouse-follow glow
-const glow = document.querySelector(".cursor-glow");
-
-if (window.matchMedia("(pointer: fine)").matches) {
-  document.addEventListener("mousemove", event => {
-    glow.style.left = event.clientX + "px";
-    glow.style.top = event.clientY + "px";
-  });
-}
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
