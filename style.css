@@ -246,48 +246,7 @@ footer p,footer>a:last-child { font-size:10px;color:var(--muted); }
   background:radial-gradient(circle,rgba(55,115,255,.09),transparent 70%);
   transform:translate(-50%,-50%);
 }
-/* RESUME SECTION */
-.resume-card {
-  max-width: 600px;
-  margin: 35px auto;
-  padding: 40px 25px;
-  text-align: center;
-  border: 1px solid rgba(0, 220, 255, .3);
-  border-radius: 22px;
-  background: linear-gradient(145deg, #101b35, #080d1c);
-  box-shadow: 0 0 35px rgba(0, 180, 255, .12);
-}
 
-.resume-icon {
-  font-size: 48px;
-  margin-bottom: 15px;
-}
-
-.resume-card h3 {
-  color: #fff;
-  margin-bottom: 12px;
-}
-
-.resume-card p {
-  color: #aab6cc;
-  margin-bottom: 25px;
-}
-
-.resume-btn {
-  display: inline-block;
-  padding: 13px 25px;
-  border-radius: 30px;
-  color: #06101c;
-  background: linear-gradient(90deg, #00e5ff, #7c5cff);
-  font-weight: 700;
-  text-decoration: none;
-  transition: .3s;
-}
-
-.resume-btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 25px rgba(0, 220, 255, .4);
-}
 
 /* FLOATING SIDE AI ASSISTANT */
 .chatbot {
