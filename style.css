@@ -1118,4 +1118,9 @@ footer > a:last-child {
     height: min(490px, 72vh);
   }
 }
+.chat-toggle svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
 
